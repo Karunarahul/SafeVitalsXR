@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme with built-in Android OS compatibility -->
+    <style name="Theme.SafeVitalsXR" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:statusBarColor">#0C101B</item> <!-- Slate Dark -->
+        <item name="android:windowBackground">#0C101B</item>
+    </style>
+</resources>
+
